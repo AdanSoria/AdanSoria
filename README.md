@@ -49,8 +49,8 @@ Actualmente expandiéndome hacia **ciberseguridad y hacking ético**.
 ## 📬 Contacto
 
 - 💼 Disponible para proyectos freelance
-- 📧 [tu@email.com](mailto:tu@email.com)
-- 🌐 [tu-portafolio.com](https://tu-portafolio.com)
+- 📧 [soria123code@email.com](mailto:soria123code@email.com)
+- 🌐 [Adan.com](https://Adan.com)
 
 <!--
 **AdanSoria/AdanSoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
